@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Collective Pulse Squash — high-craft sports journalism through a luxury minimalist lens.">
+  <title>Collective Pulse Squash</title>
+
+  <!-- Google Fonts: Bodoni Moda (display) + Inter (body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body id="top">
+
+  <!-- =====================================================
+       STICKY NAVBAR
+       ===================================================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <!-- Logo: interlocking CP monogram -->
+      <a class="logo" href="#top" aria-label="Collective Pulse Squash — Home">
+        <svg viewBox="0 0 64 64" width="52" height="52" aria-hidden="true" focusable="false">
+          <g fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+            <!-- C -->
+            <path d="M30 14H22a14 14 0 0 0 0 28h8"/>
+            <!-- P -->
+            <path d="M34 54V22h10a9 9 0 0 1 0 18H34"/>
+          </g>
+        </svg>
+      </a>
+
+      <!-- Mobile menu toggle (CSS only) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#top" class="is-active" aria-current="page">Home</a></li>
+          <li><a href="#partnership">Contact</a></li>
+          <li><a href="#events">Portfolio Page</a></li>
+          <li><a href="#journal">My Subscriptions</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#" class="icon-btn" aria-label="Account">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="11" fill="#e6e6e6"/>
+            <circle cx="12" cy="9.5" r="3.6" fill="#8a6a55"/>
+            <path d="M4.8 20.2a7.6 7.6 0 0 1 14.4 0A11 11 0 0 1 12 23a11 11 0 0 1-7.2-2.8z" fill="#5b4638"/>
+          </svg>
+        </a>
+        <a href="#" class="icon-btn cart-btn" aria-label="Shopping bag, 0 items">
+          <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false">
+            <path d="M5 8h14l-1 13H6L5 8z" fill="currentColor"/>
+            <path d="M9 9V6.5a3 3 0 0 1 6 0V9" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          </svg>
+          <span class="cart-count" aria-hidden="true">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =====================================================
+         HERO
+         ===================================================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <!-- Hero background image slot.
+           Once images/hero-squash.jpg is in the images folder, uncomment the <img> below
+           and remove the placeholder label. -->
+      <div class="hero-media placeholder" data-label="Hero Image — images/hero-squash.jpg">
+        <!-- <img src="images/hero-squash.jpg" alt="Squash player lunging on a bright court"> -->
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-top">
+          <p class="eyebrow">Collective Pulse Squash</p>
+          <span class="rule" aria-hidden="true"></span>
+          <h1 id="hero-title" class="hero-title">Elevating the Culture, Craft, and Future of Squash</h1>
+        </div>
+        <p class="hero-intro">
+          Collective Pulse Squash delivers high-craft sports journalism through a luxury minimalist lens,
+          elevating how squash is seen, felt, and shared through impactful storytelling and community engagement.
+        </p>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         THE COLLECTIVE JOURNAL
+         ===================================================== -->
+    <section class="journal-section" id="journal" aria-labelledby="journal-title">
+      <div class="container journal-grid">
+        <div class="journal-cover">
+          <div class="media-slot placeholder placeholder--portrait" data-label="Journal Cover — images/journal-cover.jpg">
+            <!-- <img src="images/journal-cover.jpg" alt="The Collective Journal magazine cover"> -->
+          </div>
+        </div>
+        <div class="journal-text">
+          <h2 id="journal-title" class="section-title">The Collective Journal</h2>
+          <p>
+            Explore the flagship publication that defines the modern squash landscape. From high-craft athlete
+            profiles to exclusive tournament retrospectives, we document the culture, craft, and future of the
+            game through a lens of luxury minimalism and raw cinematic storytelling.
+          </p>
+          <a class="link-accent" href="#partnership">Sponsorship Inquiries</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         EVENTS &amp; PRODUCTIONS
+         ===================================================== -->
+    <section class="events-section" id="events" aria-labelledby="events-title">
+      <div class="container">
+        <h2 id="events-title" class="section-title events-title">Events &amp; Productions</h2>
+
+        <div class="event-list">
+          <!-- Event 1 -->
+          <article class="event-row">
+            <div class="event-media media-slot placeholder" data-label="images/joachim-chuah.png">
+              <!-- <img src="images/joachim-chuah.png" alt="Joachim Chuah at the PSA Nash Cup"> -->
+            </div>
+            <div class="event-text">
+              <p class="eyebrow">September 2026</p>
+              <h3>PSA Nash Cup</h3>
+              <p>A high-stakes clash of world-class talent at the elite London Arena, capturing the raw intensity of the sport through our premium production lens.</p>
+            </div>
+          </article>
+
+          <!-- Event 2 -->
+          <article class="event-row">
+            <div class="event-media media-slot placeholder" data-label="images/yahya-elnawasany.png">
+              <!-- <img src="images/yahya-elnawasany.png" alt="Yahya Elnawasany with the Toronto Athletic Club Open trophy"> -->
+            </div>
+            <div class="event-text">
+              <p class="eyebrow">October 2025</p>
+              <h3>Toronto Athletic Club Open</h3>
+              <p>Deep-dive storytelling and immersive media coverage of the PSA World Tour athletes, elevating their personal journeys and professional craft.</p>
+            </div>
+          </article>
+
+          <!-- Event 3 -->
+          <article class="event-row">
+            <div class="event-media media-slot placeholder" data-label="images/nicolas-mueller.png">
+              <!-- <img src="images/nicolas-mueller.png" alt="Nicolas Mueller at the White Oaks Cup"> -->
+            </div>
+            <div class="event-text">
+              <p class="eyebrow">November 2025</p>
+              <h3>White Oaks Cup</h3>
+              <p>Introducing our flagship digital platform, bringing high-craft sports journalism and community engagement to the global squash community.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         THE ROSTER
+         ===================================================== -->
+    <section class="roster-section" id="roster" aria-labelledby="roster-title">
+      <div class="container">
+        <h2 id="roster-title" class="section-title section-title--center">The Roster</h2>
+
+        <div class="roster-grid">
+          <!-- Athlete 1 -->
+          <article class="athlete-card">
+            <div class="athlete-photo media-slot placeholder" data-label="images/matias-knudsen.jpg">
+              <!-- <img src="images/matias-knudsen.jpg" alt="Matias Knudsen on a squash court"> -->
+            </div>
+            <div class="athlete-info">
+              <h3>Matias Knudsen</h3>
+              <p class="athlete-rank">PSA World Tour Top 39</p>
+              <a class="link-accent" href="#">View Profile</a>
+            </div>
+          </article>
+
+          <!-- Athlete 2 -->
+          <article class="athlete-card">
+            <div class="athlete-photo media-slot placeholder" data-label="images/tinne-gilis.png">
+              <!-- <img src="images/tinne-gilis.png" alt="Tinne Gilis holding a trophy"> -->
+            </div>
+            <div class="athlete-info">
+              <h3>Tinne Gilis</h3>
+              <p class="athlete-rank">PSA World Tour Top 9</p>
+              <a class="link-accent" href="#">View Profile</a>
+            </div>
+          </article>
+
+          <!-- Athlete 3 -->
+          <article class="athlete-card">
+            <div class="athlete-photo media-slot placeholder" data-label="images/ivan-perez.jpg">
+              <!-- <img src="images/ivan-perez.jpg" alt="Ivan Perez with a squash racket"> -->
+            </div>
+            <div class="athlete-info">
+              <h3>Ivan Perez</h3>
+              <p class="athlete-rank">PSA World Tour Top 40</p>
+              <a class="link-accent" href="#">View Profile</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         STORIES FROM THE COURT
+         ===================================================== -->
+    <section class="stories-section" id="stories" aria-labelledby="stories-title">
+      <div class="container">
+        <h2 id="stories-title" class="section-title section-title--center">Stories from the Court</h2>
+        <p class="stories-subtitle">Collective Pulse Podcast &amp; YouTube Launches</p>
+
+        <div class="video-embed placeholder placeholder--dark" data-label="Video — YouTube embed">
+          <!-- Replace YOUR_VIDEO_ID with the real YouTube video ID, then uncomment:
+          <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+                  title="Collective Pulse Podcast &amp; YouTube"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen></iframe>
+          -->
+          <span class="play-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PARTNERSHIP INQUIRY
+         ===================================================== -->
+    <section class="inquiry-section" id="partnership" aria-labelledby="inquiry-title">
+      <div class="container">
+        <h2 id="inquiry-title" class="section-title section-title--center">Partnership Inquiry</h2>
+
+        <form class="inquiry-form" action="#" method="post" novalidate>
+          <div class="form-row form-row--2">
+            <div class="form-field">
+              <label for="first-name">First Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="first-name" name="first-name" placeholder="First Name" autocomplete="given-name" required>
+            </div>
+            <div class="form-field">
+              <label for="last-name">Last Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="last-name" name="last-name" placeholder="Last Name" autocomplete="family-name" required>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Professional Email <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" placeholder="email@organization.com" autocomplete="email" required>
+          </div>
+
+          <div class="form-field">
+            <label for="organization">Organization</label>
+            <input type="text" id="organization" name="organization" placeholder="Company or Brand Name" autocomplete="organization">
+          </div>
+
+          <div class="form-field">
+            <label for="details">Collaboration Details <span aria-hidden="true">*</span></label>
+            <textarea id="details" name="details" rows="4" placeholder="Tell us about your proposal..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-submit">Submit Inquiry</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Collective Pulse Squash</p>
+    </div>
+  </footer>
+
+</body>
+</html>
