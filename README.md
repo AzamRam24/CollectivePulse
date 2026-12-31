@@ -4,4 +4,4 @@ This is the Collective Pulse Squash website. It is plain HTML and CSS, with no b
 
 Open `index.html` in a browser, or use a Live Server extension.
 
-Photos go in `images/`. Each placeholder in `index.html` has a commented-out `<img>` tag with the expected filename.
+Site photos live in `images/`. Partnership inquiries from the contact form are sent to `partners@collectivepulse.ca`.
