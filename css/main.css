@@ -51,6 +51,32 @@ body {
   background-color: var(--color-bg);
   -webkit-font-smoothing: antialiased;
 }
+.hero {
+  position: relative;
+}
+
+.hero img {
+  filter: grayscale(100%) brightness(1.15) contrast(0.85);
+}
+
+/* white fade behind the text, to the left */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.85) 0%,
+    rgba(255, 255, 255, 0.6) 40%,
+    rgba(255, 255, 255, 0) 70%
+  );
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
 
 img,
 iframe,
@@ -177,6 +203,11 @@ h1, h2, h3 {
   display: none;
 }
 
+.media-slot {
+  position: relative;
+  overflow: hidden;
+}
+
 .media-slot img {
   position: absolute;
   inset: 0;
@@ -207,9 +238,10 @@ h1, h2, h3 {
   line-height: 0;
 }
 
-.logo svg {
+.logo img {
   width: 52px;
   height: 52px;
+  object-fit: contain;
 }
 
 .main-nav {
@@ -480,6 +512,10 @@ h1, h2, h3 {
   aspect-ratio: 4 / 4.4;
 }
 
+.athlete-photo img {
+  object-position: center top;
+}
+
 .athlete-info {
   flex: 1;
   padding: 1.6rem 1.5rem 1.8rem;
@@ -571,6 +607,10 @@ h1, h2, h3 {
 .inquiry-form {
   max-width: 560px;
   margin: clamp(2.5rem, 5vw, 4rem) auto 0;
+}
+
+.form-honey {
+  display: none;
 }
 
 .form-row--2 {
